@@ -13,14 +13,11 @@ Armin Dolbashian - Original Concept, Level One
 Code:
 `import random`
 `import time`
-
 `GlobalJump = 7`
 `GlobalTruth = True`
-
 `def RNG():`
 	`rng = random.randint(0,5)`
 	`return rng`
-
 `def isDead(inputB):`
 	`if(inputB == 1):`
 		`print("Continue")`
@@ -29,14 +26,11 @@ Code:
 	`if(inputB == 0):`
 		`print("You Died")`
 		`return True`
-
 `def resetJumps(inputA):`
 	`inputA = 5`
-
 `def reduceJumps(inputC):`
 	`inputC -= 1`
 	`return inputC`
-
 `def Rewards(Jumper, RandomEvent):`
 	`rwn = RNG()`
 	`if(rwn == 0):`
@@ -54,7 +48,6 @@ Code:
 	`else:`
 		`print("No Rewards, Just a case of Bad Luck")`
 		`return Jumper`
-
 `def fightWyvern(jumps):`
 	`PlayerStates = {'Rest' : 0, 'Attack' : 1}`
 	`WyvernStates = {'Rest' : 0, 'Attack' : 1}`
