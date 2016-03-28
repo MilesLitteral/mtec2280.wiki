@@ -15,5 +15,5 @@ Miles J. Litteral - Level Two, Game Mechanics Design (Random number generator, e
 Armin Dolbashian - Original Concept, Level One
 
 
-## Code:
+## Code
 [JumpNDie Source](https://github.com/MilesLitteral/mtec2280/blob/master/JumpnDie.py)
