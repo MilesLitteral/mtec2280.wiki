@@ -5,7 +5,7 @@ Jump N Die is a text based adventure game taking place in a dark world. You the 
 We reached our original goals with what we wanted to make which is largely a proof of concept then fleshed out into a two level demo. From here more levels would be made, puzzles and new mechanics, along with other weapons gained in your journey.
 
 ## Bugs
-- The only bug encountered during development was a random death error during the second level that was not withstanding to the player session, This was largely solved with the current version. 
+- A random death error during the second level that was not withstanding to the player session, This was largely solved with the current version. 
 
 - Dying in level one does not result in a game over and instead transits the player to level two. This is intended for the Development Build.
 
