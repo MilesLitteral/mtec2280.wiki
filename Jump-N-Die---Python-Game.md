@@ -26,6 +26,7 @@ We reached our original goals with what we wanted to make which is largely a pro
 
 ## Credits
 Miles J. Litteral - Level Two, Game Mechanics Design (Random number generator, etc)
+
 Armin Dolbashian - Original Concept, Level One
 
 
