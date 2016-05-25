@@ -22,11 +22,10 @@ We reached our original goals with what we wanted to make which is largely a pro
 - A random death error during the second level that was not withstanding to the player session, This was largely solved with the current version. 
 
 - Dying in level one does not result in a game over and instead transits the player to level two. This is intended for the Development Build.
-
 - Issues using Arduino for serial communication. This was largely a Mac only issue.
+
 ## Credits
 Miles J. Litteral - Level Two, Game Mechanics Design (Random number generator, etc)
-
 Armin Dolbashian - Original Concept, Level One
 
 
