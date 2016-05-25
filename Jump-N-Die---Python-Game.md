@@ -17,7 +17,7 @@ We reached our original goals with what we wanted to make which is largely a pro
 
 ## Pictures
 ![Final Control](https://github.com/MilesLitteral/mtec2280/blob/master/Pictures/20160525_131424.jpg)
-
+![Controller Sketch] (https://github.com/MilesLitteral/mtec2280/blob/master/Pictures/Game%20Sketch.png)
 ## Bugs
 - A random death error during the second level that was not withstanding to the player session, This was largely solved with the current version. 
 
