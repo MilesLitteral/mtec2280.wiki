@@ -14,6 +14,10 @@ Levels: 5
 ## Progress
 We reached our original goals with what we wanted to make which is largely a proof of concept then fleshed out into a two level demo. From here more levels would be made, puzzles and new mechanics, along with other weapons gained in your journey.
 
+
+## Pictures
+![Final Control](https://github.com/MilesLitteral/mtec2280/blob/master/Pictures/20160525_131424.jpg)
+
 ## Bugs
 - A random death error during the second level that was not withstanding to the player session, This was largely solved with the current version. 
 
